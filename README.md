@@ -1,16 +1,12 @@
 <h1 align="center">Hi, I'm Monish Kumar A 👋</h1>
-<h3 align="center">Systems Engineer at Infosys · AI &amp; Data Science · Tech Content Creator</h3>
+<h3 align="center">Systems Engineer at Infosys · AI & Data Science · Tech Content Creator</h3>
 
 <p align="center">
-  <img src="assets/profile.jpeg" alt="Monish Kumar A" width="160" />
+  <img src="https://avatars.githubusercontent.com/u/134700501?v=4" alt="Monish Kumar A" width="160" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2355D6E8&center=true&vCenter=true&width=650&height=45&lines=Curious+by+nature.+Driven+to+build.;Systems+Engineer+%7C+AI+%26+Data+Science;Building+an+AI+Agent;Creating+and+sharing+what+I+learn" alt="Curious by nature. Driven to build. Systems Engineer, AI and Data Science, building an AI agent, and sharing what I learn." />
-</p>
-
-<p align="center">
-  <a href="https://in.linkedin.com/in/imonishkumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://in.linkedin.com/in/imonishkumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://github.com/imonishkumar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:monisharunagiri@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -27,13 +23,12 @@ I’m interested in artificial intelligence, machine learning, data science, ful
 
 - Currently building a personal AI agent and exploring practical Agentic AI workflows
 - Completed Infosys technical training in Java and SQL in Mysuru; now based at the Bengaluru Development Center
-- Reach me at [monisharunagiri@gmail.com](mailto:monisharunagiri@gmail.com)
 
 ---
 
 ## Skills & Tools
 
-- **Programming:** Python, Java, JavaScript, SQL, HTML, CSS
+- **Programming:** Python, Java, JavaScript, PHP, SQL, HTML, CSS
 - **AI & Data Science:** Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analysis, Data Visualization, Regression Algorithms, Natural Language Processing
 - **Frameworks & Tools:** Flask, Bootstrap, Flutter, Power BI, Jupyter Notebook, Postman, Git, GitHub
 - **Professional Skills:** Problem Solving, Teamwork, Communication, Adaptability, Continuous Learning, Project Coordination
@@ -67,19 +62,20 @@ Basketball participant and Sports Day Basketball Championship winner; coordinate
 
 ## Certifications
 
-- Postman API Fundamentals Student Expert — January 2024
-- AMCAT Certified Business Analyst
-- AMCAT Certified Data Processing Specialist
-- AMCAT Certified in English Comprehension
-- AMCAT Certified Proficiency in English
-- AMCAT Certified Software Development Trainee
-- AMCAT Certified Software Engineer — IT Services
-- AMCAT Certified Software Engineer — Product
-- Artificial Intelligence Internship — Edunet Foundation
-- Accenture North America Data Analytics and Visualization Job Simulation
+**AI & Data**
 - Claude Certified Architect — Foundations
 - Claude Certified Associate — Foundations
 - Claude Certified Developer — Foundations
+- Artificial Intelligence Internship — Edunet Foundation
+- Accenture North America Data Analytics and Visualization Job Simulation
+
+**APIs & Engineering**
+- Postman API Fundamentals Student Expert — January 2024
+
+**AMCAT Certifications**
+- Software Engineer — Product · Software Engineer — IT Services · Software Development Trainee
+- Business Analyst · Data Processing Specialist
+- Proficiency in English · English Comprehension
 
 ---
 
@@ -98,8 +94,7 @@ Basketball participant and Sports Day Basketball Championship winner; coordinate
 ## GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=imonishkumar&show_icons=true&locale=en&theme=transparent" alt="Monish's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=imonishkumar&layout=compact&locale=en&theme=transparent" alt="Most used programming languages" />
+  <img src="https://streak-stats.demolab.com/?user=imonishkumar&theme=transparent&hide_border=true" alt="Monish's GitHub streak stats" />
 </p>
 
 <p align="center">
