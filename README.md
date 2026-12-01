@@ -1,174 +1,118 @@
-<h1 align="center">Hi 👋, I'm MONISH KUMAR</h1>
-<h3 align="center">🚀 Data Science, Web Developer, and XR Developer Enthusiast 🌟</h3>
+<h1 align="center">Hi, I'm Monish Kumar A 👋</h1>
+<h3 align="center">Systems Engineer at Infosys · AI &amp; Data Science · Tech Content Creator</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Data+Science+%7C+Web+Developer+%7C+XR+Developer;Python+%7C+Java+%7C+Flask;Alway+Learning+New+Technologies!">
+  <img src="assets/profile.jpeg" alt="Monish Kumar A" width="160" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=%2355D6E8&center=true&vCenter=true&width=650&height=45&lines=Curious+by+nature.+Driven+to+build.;Systems+Engineer+%7C+AI+%26+Data+Science;Building+an+AI+Agent;Creating+and+sharing+what+I+learn" alt="Curious by nature. Driven to build. Systems Engineer, AI and Data Science, building an AI agent, and sharing what I learn." />
+</p>
+
+<p align="center">
+  <a href="https://in.linkedin.com/in/imonishkumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/imonishkumar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:monisharunagiri@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 🙋‍♂️ **About Me**
-- 🔭 I’m currently working on **Data Science, Web Development, and XR Development**  
-- 🌱 I’m exploring **Deep Learning, Big Data Analysis, and AR/VR Development**  
-- 💬 Ask me about **Python, Flask, Django, Power BI, Tableau, SQL, and Java**  
-- 🏆 Recent Achievement: **1st Place at National Level Symposium (2024-2025)**  
-- 🎯 Passionate about building **innovative, scalable, and user-centric solutions**  
-- ✨ Fun Fact: I love to explore new frameworks and technologies to solve real-world problems!  
-- 📫 How to reach me: [monishkumarpecai@gmail.com](mailto:monishkumarpecai@gmail.com)  
+## About Me
+
+I’m a Systems Engineer at **Infosys** in Bengaluru and a B.Tech graduate in **Artificial Intelligence and Data Science** from Panimalar Engineering College, Chennai (2022–2025, academic score: 8.5).
+
+I’m interested in artificial intelligence, machine learning, data science, full-stack development, Flutter, Generative AI, and Agentic AI. I enjoy turning real-world problems into useful, user-focused applications by combining software, data, and automation.
+
+**Curious by nature. Driven to build.** I’m also a tech content creator, sharing ideas and lessons from what I learn along the way.
+
+- Currently building a personal AI agent and exploring practical Agentic AI workflows
+- Completed Infosys technical training in Java and SQL in Mysuru; now based at the Bengaluru Development Center
+- Reach me at [monisharunagiri@gmail.com](mailto:monisharunagiri@gmail.com)
 
 ---
 
-### 💡 **My Projects**
-#### 🚀 **Web Development Projects**
-- **Learning Management System (LMS):**  
-  A dynamic LMS built with **PHP, HTML, CSS, JavaScript, and SQL**, featuring student enrollment, course management, attendance tracking, and progress monitoring.  
+## Skills & Tools
 
-- **Image-Based Graphical Password Authentication System:**  
-  A secure authentication system using image-coordinate patterns, built with **Flask** and **PostgreSQL**.  
-
-#### 📊 **Data Science Projects**
-- **Trash to Treasure:**  
-  An AI-powered project promoting waste disposal through rewards, enhancing community engagement and sustainability.  
-
-- **AI Chatbot for Mental Health Support (SAFESPACE):**  
-  Designed an **AI-driven anonymous counseling platform** that prioritizes user privacy and accessibility.  
-
-#### 🕶️ **XR Development**
-- **Immersive Learning Modules:**  
-  Developed an **AR/VR educational app** to enhance learning experiences using immersive technology.  
+- **Programming:** Python, Java, JavaScript, SQL, HTML, CSS
+- **AI & Data Science:** Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, Data Analysis, Data Visualization, Regression Algorithms, Natural Language Processing
+- **Frameworks & Tools:** Flask, Bootstrap, Flutter, Power BI, Jupyter Notebook, Postman, Git, GitHub
+- **Professional Skills:** Problem Solving, Teamwork, Communication, Adaptability, Continuous Learning, Project Coordination
 
 ---
 
-### 🌟 **Certifications**
-- **Google AI Essentials (Coursera)** - August 2024  
-- **Oracle Cloud Infrastructure - Generative AI (OCP)** - July 2024  
-- **Data Science for Beginners (NASSCOM)** - February 2024  
-- **Postman API Fundamentals** - January 2024  
+## Recent Work
+
+### Personal / Real-Time Project
+
+- **AI Agent** *(in progress)* — Building a personal AI agent and exploring practical Agentic AI workflows. More implementation details and links will be added as the project develops.
+
+### College Projects
+
+- **Superstore Analysis** — Analyzed retail sales, orders, customers, and products to identify business trends and data-driven insights. **Tools:** Python, Jupyter Notebook, Power BI.
+- **Mental Health Tracker** — Explored mental-health outcomes using collected data, preprocessing, and regression algorithms. **Tools:** Python, Machine Learning. *For educational and research purposes only.*
+- **Symptom Checker Chatbot** — A conversational project that collects symptoms and provides general condition-related information. **Tools:** Python, RNN, Machine Learning, NLP. *Educational use only; not medical advice.*
+- **Image-Based Graphical Password Authentication System** — An authentication concept that uses selected image coordinates instead of text passwords. **Tools:** Python, Flask, HTML, CSS, JavaScript.
+- **Student Management System** — A responsive system for student enrollment, attendance, academic progress, and institutional communication. **Tools:** PHP, HTML, CSS, JavaScript, Bootstrap.
 
 ---
 
-### 🏆 **Achievements**
-- 🥇 **National Level Symposium Winner** (St. Joseph's Institute of Technology)  
-- 🏀 **Basketball Champion** (Sports Day 2024)  
-- 🎤 **Event Coordinator for ICONIC and Intelliconz 2024**  
+## Education
+
+**Bachelor of Technology — Artificial Intelligence and Data Science**  
+Panimalar Engineering College, Chennai · **2022–2025** · Academic score: **8.5**
+
+Basketball participant and Sports Day Basketball Championship winner; coordinated technical events, multimedia activities, and paper presentations.
 
 ---
 
-### 📈 **Learning Goals**
-- 🔍 Exploring advanced **Machine Learning and Deep Learning Frameworks**  
-- ☁️ Diving deeper into **Cloud Computing** and **Big Data Analytics**  
-- 🌐 Improving skills in **AR/VR Development** and **Unity**  
+## Certifications
+
+- Postman API Fundamentals Student Expert — January 2024
+- AMCAT Certified Business Analyst
+- AMCAT Certified Data Processing Specialist
+- AMCAT Certified in English Comprehension
+- AMCAT Certified Proficiency in English
+- AMCAT Certified Software Development Trainee
+- AMCAT Certified Software Engineer — IT Services
+- AMCAT Certified Software Engineer — Product
+- Artificial Intelligence Internship — Edunet Foundation
+- Accenture North America Data Analytics and Visualization Job Simulation
+- Claude Certified Architect — Foundations
+- Claude Certified Associate — Foundations
+- Claude Certified Developer — Foundations
 
 ---
 
-### 🛠️ **Languages and Tools**
+## Achievements
+
+- 🥇 First prize in the HiLife Fitness Run at Infosys Bengaluru
+- 🏆 First prize in Numerous Nexus at Mathiesta 2024–2025
+- 🏀 Basketball Sports Day Championship winner
+- 🎤 Coordinated the “Ink and Insight” technical event
+- 🎨 Coordinated multimedia activities and paper presentations
+- 📚 Completed Infosys technical training in Mysuru
+- 🚀 Transitioned from trainee to Systems Engineer at the Bengaluru Development Center
+
+---
+
+## GitHub
+
 <p align="center">
-  <!-- Programming Languages -->
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-  </a>
-  <a href="https://www.java.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-  </a>
-  <a href="https://www.php.net/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40" />
-  </a>
-  <a href="https://dart.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" alt="Dart" width="40" height="40" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=imonishkumar&show_icons=true&locale=en&theme=transparent" alt="Monish's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=imonishkumar&layout=compact&locale=en&theme=transparent" alt="Most used programming languages" />
+</p>
 
-  <!-- Web Development -->
-  <a href="https://html.spec.whatwg.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="40" height="40" />
-  </a>
-  <a href="https://getbootstrap.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40" />
-  </a>
-
-
-  <!-- Back-End Frameworks -->
-  <a href="https://flask.palletsprojects.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-icon.svg" alt="Flask" width="40" height="40" />
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/djangoproject/djangoproject-icon.svg" alt="Django" width="40" height="40" />
-  </a>
-
-  <!-- Database and Cloud -->
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
-  </a>
-  <a href="https://www.microsoft.com/en-us/sql-server/sql-server-2022" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="40" height="40" />
-  </a>
-  
-
-  <!-- Data Analytics and Visualization -->
-  <a href="https://powerbi.microsoft.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-icon.svg" alt="Power BI" width="40" height="40" />
-  </a>
-  <a href="https://www.tableau.com/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau" width="40" height="40" />
-  </a>
-
-  <!-- Version Control -->
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40" />
-  </a>
-
-  <!-- Mobile Development -->
-  <a href="https://flutter.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40" />
-  </a>
-
-  <!-- Tools and IDEs -->
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40" />
-  </a>
-
-  <a href="https://www.jetbrains.com/pycharm/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" alt="PyCharm" width="40" height="40" />
-  </a>
-
-  <!-- Other Tools -->
-  <a href="https://www.arduino.cc/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" width="40" height="40" />
-  </a>
-  <a href="https://postman.com" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40" />
-  </a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=imonishkumar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 ---
 
-### 📊 **GitHub Stats**
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=imonishkumar&show_icons=true&theme=radical&locale=en" alt="imonishkumar" />
-</p>
+## Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=imonishkumar&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+Open to conversations about software development, artificial intelligence, data science, full-stack development, and technology opportunities.
 
----
-
-### 🤝 **Let's Collaborate!**
-- 💡 Interested in working together on **Data Science, Web Development, or XR Development** projects?  
-  Feel free to [reach out](mailto:monishkumarpecai@gmail.com)!  
-
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imonishkumar&label=Profile%20Views&color=0e75b6&style=flat" alt="imonishkumar" />
-</p>
+- **Email:** [monisharunagiri@gmail.com](mailto:monisharunagiri@gmail.com)
+- **LinkedIn:** [imonishkumar](https://in.linkedin.com/in/imonishkumar)
+- **GitHub:** [imonishkumar](https://github.com/imonishkumar)
+- **Location:** Bengaluru, Karnataka, India
